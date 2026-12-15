@@ -3,6 +3,7 @@
   "name": "familymeals",
   "main": "src/worker.js",
   "compatibility_date": "2025-09-01",
+  "previews": {},
   "assets": { "directory": "./public", "binding": "ASSETS" },
   // The database is created automatically on the first deploy.
   "d1_databases": [{ "binding": "DB", "database_name": "familymeals" }],
